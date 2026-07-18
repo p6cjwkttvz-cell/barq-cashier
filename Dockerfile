@@ -5,7 +5,7 @@ WORKDIR /app
 # نسخ ملفات المشروع
 COPY package*.json ./
 COPY server.js ./
-COPY public ./public
+COPY db.js ./
 
 # تثبيت المكتبات
 RUN npm install --production
